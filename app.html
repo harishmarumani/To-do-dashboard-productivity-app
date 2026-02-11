@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body onload="checkUser()">
+    <div class="box">
+      <h2>My Tasks</h2>
+      <input type="text" id="taskInput" placeholder="Enter task" />
+      <button onclick="addTask()">Add Task</button>
+      <ul id="taskList"></ul>
+      <button class="logout" onclick="logout()">Logout</button>
+    </div>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>
